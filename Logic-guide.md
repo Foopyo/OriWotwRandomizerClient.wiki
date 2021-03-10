@@ -13,6 +13,7 @@ The logic can ask you to use these skills, individualy or in combination:
 * Flap for activating the soups in Baur, changing the state in Baur, collecting items under leaves pile and activating wind current
 * Glide for both horizontal movement or gliding in wind current
 * Flash to go through darkness in Depths
+* Hamer or Spear to break brekable floor and ceiling
 
 In this difficulty, the logic expects you to have found Regenerate and having enough HPs to enter Woods, Pools, Depths, Baur, Wastes and Willow. Woods, Pools, Depths and Baur require at leats 4.5 HPs, Wastes requires at least 5.5 HPs and Willow requires 6.5 HPs. Regenerate is also expected for combat shrines, arenas and boss fights.
 
