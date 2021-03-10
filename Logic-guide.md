@@ -24,7 +24,7 @@ The Gorlek difficulty is for more advanced players. In this difficulty, more pre
 * Bashing light burst's projectile for horizontla movement
 * One damage boost per path, regardless of the amount of damage (taking one damage which reduce your health by 3 HPs would be in logic but taking two damages which each reduce your health by 1 HP is not in logic despite the fact that you lost less HP)
 * Use sword or hammer aerial combo in order to hover
-* Use sword or hammer up attack to gain extra height
+* Use sword or hammer up attack for extra height
 * Using the Triple Jump shard
 * Bow to go through darkness in Depths
 
