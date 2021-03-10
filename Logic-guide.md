@@ -21,7 +21,7 @@ In this difficulty, the logic expects you to have found Regenerate and having en
 
 The Gorlek difficulty is for more advanced players. In this difficulty, more precise utilisation of skills are required. These options are added to the logic
 * Paths that would be possible with moki's rules but are either not obvious or too tricky to execute for the moki difficulty
-* Connection that are not obvious for moki's player because the camera isn't showing a pickup ![](https://gfycat.com/unimportantamplekiskadee)
+* Connection that are not obvious for moki's player because the camera isn't showing a pickup ![](https://gfycat.com/ifr/UnpleasantTiredBeauceron)
 * Bashing light burst's projectile for horizontla movement ![](https://gfycat.com/unpleasanttiredbeauceron)
 * One damage boost per path, regardless of the amount of damage (taking one damage which reduce your health by 3 HPs would be in logic but taking two damages which each reduce your health by 1 HP is not in logic despite the fact that you lost less HP)
 * Use sword or hammer aerial combo in order to hover
