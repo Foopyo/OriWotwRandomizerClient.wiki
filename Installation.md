@@ -1,4 +1,4 @@
-# Instalation
+# Installation
 
 First, you will need the latest version of Ori and the Will of the Wisps so make sure your game is up to date. Then, download the lastest WotWRando.exe from [this page](https://github.com/sparkle-preference/OriWotwRandomizerClient/releases).
 
