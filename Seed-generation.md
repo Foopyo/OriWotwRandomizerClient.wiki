@@ -8,6 +8,7 @@ The logic group is basically the difficulty of the seed. By default it’s set t
 * Gorlek adds more advanced movement skills like weapon hovering and damage boosts.
 * Glitched paths will add glitches to the logic. Each logic group has its own set of glitches (except for Moki which is glitchless).
 * Unsafe paths will add paths that have not been sorted in any logic group. There is a large range of difficulties in unsafe paths, as it includes any paths the logic creators have found that don’t fit into one of the current logic group. Although it’s unlikely, it is also possible that some paths can result in softlocks as these paths are not verified by the path validator.
+
 If you want to learn more about what the each group wan expect from you, please check the [logic guide](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Logic-guide).
 
 
