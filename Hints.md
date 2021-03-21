@@ -1,5 +1,3 @@
-# Hints
-
 During the [seed generation](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Seed-generation), you have the option of enabling hints. These are sold by NPCs and provide information on the locations of important skills.
 
 The most common form of hints are the Zone Hints sold by Lupo. If you buy Lupo’s map of an area, instead of giving you an item Lupo will give you a hint which will tell you how many Key Items are in this area. Key Items include every skill, plus Clean Water and Water Breath.
