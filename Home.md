@@ -10,7 +10,7 @@ This wiki includes lots of information to help install the game, understand the 
 * [Installation](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Installation)
 * [Launching the randomizer](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Launching-the-randomizer)
 * [Seed generation](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Seed-generation)
-* [Logic guide](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Logic-guide)
+* [Logic guide](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Logic-groups)
 * [Settings](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Settings)
 * [Keybinds](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Keybinds)
 * [Tutorials](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Tutorials)
