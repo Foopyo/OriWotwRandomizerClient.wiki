@@ -1,3 +1,4 @@
+Main pages
 * [Home](https://github.com/Foopyo/OriWotwRandomizerClient/wiki)
 * [New features](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/New-features)
 * [Installation](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Installation)
