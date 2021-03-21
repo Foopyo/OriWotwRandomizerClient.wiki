@@ -1,5 +1,3 @@
-# Projectile redirection
-
 Changing the direction of a projectile lets you break walls that can not be broken otherwise. Even if it is usually done by bashing a projectile, there are other options for it.
 
 The first one is the shard deflector which lets you change the direction of a projectile by hitting it with Sword or Hammer.
