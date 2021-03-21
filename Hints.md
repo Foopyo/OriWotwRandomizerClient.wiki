@@ -8,4 +8,4 @@ If you speak to Lupo in his house at Glades, on top of selling Zone Hints for Wo
 
 Opher is also selling a hint for Clean Water, Glide, Bash and Bow instead of selling Water Breath. In order to unlock this hint, you first need to complete Wellspring's escape and then buy it from Opher at 2500 Spirit Light. Like for Lupo’s hint, the price will decrease if you already have some of the skills related to this hint.
 
-After buying these hints, you can press Alt+P[link to commands] or open your map to display them again.
+After buying these hints, you can press [Alt+P](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Randomizer's-special-commands) or open your map to display them again.
