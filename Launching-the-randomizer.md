@@ -8,5 +8,7 @@ The randomizer will then launch Ori and the Will of the Wisps. If it takes too l
 
 When you reach the main menu, you can try to press [Alt+L](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Randomizer's-special-commands) which should display a textbox with some information about the seed. If nothing appeared, the randomizer failed to inject itself in the game so you’ll need to close the game and open your .wotwr file again.
 
+***
+
 Once the randomizer launches successfully, you simply need to start playing! It’s recommended to play on a new save file because the randomizer will also affect savefiles made with the base game.
 If you ever feel lost when playing a seed, you can open your map and use the logic filter which will show you every item you can collect with the skills you have. You can also read the [logic guide](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Logic-guide) to learn more about what the randomizer might want you to do. The community is also able to help so don’t hesitate to join the [Ori randomizer Discord](https://discord.gg/Ahwh4Na) or the [Ori speedrunning Discord](https://discord.com/invite/aSz79M4) if you need help with something!
