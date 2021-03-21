@@ -1,4 +1,4 @@
-# New Items
+# Bonus Items
 
 The items you can found in the randomizer are usually items from the base game like keystones, health upgrades or skills but the randomizer also adds some new items to the mix if you enable the Bonus Items option during the [seed generation](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Seed-generation):
 
