@@ -1,5 +1,3 @@
-# Items locations
-
 There are 377 items locations in the entire game. Depending on your [seed generation](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Seed-generation) settings, this number might change.
 * 14 Spirit Trees
 * 24 Life Fragments
