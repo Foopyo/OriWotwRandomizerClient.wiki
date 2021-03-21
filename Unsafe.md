@@ -9,4 +9,4 @@ The unsafe [logic group](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/
 * Aerial [sentry jumps](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Sentry-jump)
 * Grenade to go through darkness in Depths
 
-Unsafe logic is also removing all requirement in order to enter an area while [Gorlek](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Gorlek) requires Regenerate and [Moki](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Moki) requires Regenerate and minimum health.
+Unsafe logic is also removing all requirement in order to enter Woods, Pools, Depths, Baur, Wastes and Willow while [Gorlek](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Gorlek) requires Regenerate and [Moki](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Moki) requires Regenerate and between 4.5 and 6.5 HP.
