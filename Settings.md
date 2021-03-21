@@ -1,5 +1,3 @@
-# Settings
-
 To open the settings, launch RandoSettings.exe. This will open a window with a bunch of options which you can check to enable:
 * Cursor lock: Locks the cursor in the game window, which prevents the mouse from moving off screen. Useful if you are playing in windowed display mode or with multiple screens.
 * Invert Swim Speeds: In the vanilla game, holding the jump button makes Ori swims faster. With this option, Ori will be swimming at maximum speed by default and will be slowing down when holding your jump button.
