@@ -8,4 +8,4 @@ The Gorlek [logic group](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/
 * Using the Triple Jump shard
 * Bow to go through darkness in Depths
 
-The logic still expects you to have found Regenerate to enter Woods, Pools, Depths, Baur, Wastes and Willow but unlike in moki, there is no HP requirement to enter these areas in gorlek. Regenerate is still expected for boss fights, arenas and combat shrines.
+The logic expects you to have found Regenerate to enter Woods, Pools, Depths, Baur, Wastes and Willow but unlike in [Moki](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Moki), there is no HP requirement to enter these areas in Gorlek. Regenerate is still expected for boss fights, arenas and combat shrines.
