@@ -1,5 +1,3 @@
-# Weapon jumps
-
 Weapon jumps let you get more height from your double jump than usual. You can do them with both Sword or Hammer.
 
 ## Sword jumps
