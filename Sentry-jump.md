@@ -1,5 +1,3 @@
-# Sentry jumps
-
 Sentry jump is one of the biggest glitch in Ori and the Will of the Wisps. By using an upslash with either sword or hammer and a sentry, you will make a big jump. You can use it while on the ground or mid-air but the timing is different for every variation.
 Since you are using a Sentry, you will spend 1 energy each time you do a sentry jump. Remember that you can only place 3 Sentries at a time so you will need to wait the end of your first Sentry before doing a 4th sentry jump in a row.
 
