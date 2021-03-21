@@ -1,5 +1,3 @@
-# Glide jump
-
 With glide, you can make a jump mid-air without a double jump. This can be useful when you lack vertical movement options. Glide jumping does not use your double jump so you can view it as an additional jump.
 To perform it, while grounded, stand still and hold glide then jump. When you reach the apex of your jump, release glide and press jump again.
 
