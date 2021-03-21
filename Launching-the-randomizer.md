@@ -1,5 +1,3 @@
-# Launching the randomizer
-
 After [installing the randomizer](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Installation), you need to get a .wotwr file. These files contain the necessary information for your randomized playthrough, like the location of each item. You can generate these files yourself by using the [seed generator](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Seed-generation).
 
 After you get your first .wotwr file, you want to double click on it. It should ask you which program you want to use in order to open this type of file. Choose to browse for more apps on your computer and search the file WotwRando.exe which is located in your randomizer installation folder. Once you associated .wotwr files to the randomizer executor, you shouldn’t have to do it again and simply double clicking on a .wotwr will launch the randomizer.
