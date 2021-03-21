@@ -2,7 +2,7 @@
 
 The randomizer adds a few new commands you can activate by pressing multiple keys at the same time. Many of these are disabled in race seeds.
 
-* Alt + P: Shows your progress in the seed (number of pickup collected, progress in goals[link to goal mode] and [hints[](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Hints))
+* Alt + P: Shows your progress in the seed (number of pickup collected, progress in goals[link to goal mode] and [hints](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/Hints))
 * Alt + L: Reloads the current seed.
 * Alt + T: Shows the textbox of the last item you collected
 * Ctrl + Alt + D: Toggle Debug Menu
