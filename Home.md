@@ -4,6 +4,8 @@ This is a mod for the PC version of Ori and the Will of the Wisps which changes 
 
 This wiki includes lots of information to help install the game, understand the options for seed generation, and learn about all the new things included in this mod.
 
+![](https://thumbs.gfycat.com/ImpassionedImportantGalapagossealion-size_restricted.gif)
+
 ***
 
 * [New features](https://github.com/Foopyo/OriWotwRandomizerClient/wiki/New-features)
